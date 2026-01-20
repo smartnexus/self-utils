@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "self-utils"
+version = "0.0.1"
+dependencies = ["numpy", "pandas", "matplotlib", "plotly", "requests"]
+requires-python = "=3.9.6"
+authors = [
+  {name = "smartnexus", email = "smartnexus@icloud.com"},
+]
+readme = "README.md"
